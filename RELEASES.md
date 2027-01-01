@@ -5,6 +5,18 @@ moves to **test** and **prod** only through the Controller, after it passed belo
 approval. Newest first. Each entry: the changes (pull requests) and where it ran. Update this file in the PR
 that records a release reaching prod (README → Releasing).
 
+## v1.12.2 — 2026-12-04
+
+Ran in: dev ✅ 2026-12-04 · test ✅ 2026-12-05 · prod ✅ 2026-12-05
+
+- fix: update minimatch, cross-spawn and dompurify (security advisories) ([#88](https://github.com/goawaygoofficial/goawaygo_web_frontend/pull/88))
+
+## v1.12.1 — 2026-11-14
+
+Ran in: dev ✅ 2026-11-14 · test ✅ 2026-12-05 · prod ✅ 2026-12-05
+
+- Docs: MVP 2 closed ([#87](https://github.com/goawaygoofficial/goawaygo_web_frontend/pull/87))
+
 ## v1.12.0 — 2026-11-14
 
 Ran in: dev ✅ 2026-11-14 · test ✅ 2026-11-14 · prod ✅ 2026-11-14
